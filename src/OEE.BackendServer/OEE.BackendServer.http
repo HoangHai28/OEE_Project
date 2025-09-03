@@ -1,0 +1,6 @@
+@OEE.BackendServer_HostAddress = http://localhost:5053
+
+GET {{OEE.BackendServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
